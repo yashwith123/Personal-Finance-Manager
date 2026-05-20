@@ -1,0 +1,9 @@
+src/main/java/financemanager/App.java
+src/main/java/financemanager/core/FinanceManager.java
+src/main/java/financemanager/model/Transaction.java
+src/main/java/financemanager/model/TransactionType.java
+src/main/java/financemanager/ui/AddTransactionDialog.java
+src/main/java/financemanager/ui/FinanceManagerGUI.java
+src/main/java/financemanager/ui/TransactionTableModel.java
+src/main/java/financemanager/ui/MonthlyReportDialog.java
+src/main/java/financemanager/ui/ExpenseAnalyticsDialog.java

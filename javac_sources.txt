@@ -1,0 +1,7 @@
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\App.java
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\core\FinanceManager.java
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\model\Transaction.java
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\model\TransactionType.java
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\ui\AddTransactionDialog.java
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\ui\FinanceManagerGUI.java
+C:\Documents\Projects\Finance manager\src\main\java\financemanager\ui\TransactionTableModel.java
